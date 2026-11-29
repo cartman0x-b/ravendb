@@ -13,6 +13,8 @@ namespace FastTests.Client.Documents
         [RavenData(DatabaseMode = RavenDatabaseMode.All)]
         public void PatchOnEnumShouldWork(Options options)
         {
+            if (options.DatabaseMode == RavenDatabaseMode.Sharded)
+                Assert.Fail("deliberate POC failure: sharded case only");
             using (var store = GetDocumentStore(options))
             {
                 string id;
