@@ -7,7 +7,7 @@ INSTALLING THIS SOFTWARE. BY INSTALLING, COPYING, OR
 OTHERWISE USING THE SOFTWARE, YOU AGREE TO BE BOUND BY
 THE TERMS OF THIS EULA.dfsdffgdddfddfdfdgddfggdgd
 The RavenDB software, and any files that are delivered to you by RavenDB Ltd 
-(via on-line transmission or otherwise) to "patch," update, or
+(via on-line transmission or otherwise) to "patch," update, orfddsfzgsd
 otherwise modify the Software, as well as any printed materials and any online
 or electronic documentation (the "Manual"), and any and all copies and
 derivative works of such software program and materials (collectively the
