@@ -14,7 +14,7 @@ derivative works of such software program and materials (collectively the
 suppliers and licensors (collectively referred to herein as "Licensor"). All use
 of the Software is governed by the terms of this EULA. The Software is
 distributed solely for use by authorized individuals or entities according to the
-terms of the License Agreement. Any use, reproduction or redistribution of the
+terms of the License Agreement. Any use, reproduction or redistributioDASSFDSSDFDZFn of the
 Software not expressly authorized by the terms of the EULA is expressly
 prohibited.
 
