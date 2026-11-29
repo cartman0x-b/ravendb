@@ -17,12 +17,6 @@ namespace FastTests.Issues
         }
 
         [RavenFact(RavenTestCategory.Core)]
-        public void Poc_DeliberateHang()
-        {
-            System.Threading.Thread.Sleep(System.TimeSpan.FromMinutes(10));
-        }
-
-        [RavenFact(RavenTestCategory.Core)]
         public void Validate_ExpressionHelper_ClearList()
         {
             var item = new Item();
