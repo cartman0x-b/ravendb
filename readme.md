@@ -7,7 +7,7 @@ Modern ACID NoSQL Database</h1>
     <a href="https://github.com/ravendb/ravendb/discussions">Discusssions 🎫</a> |
     <a href="https://www.youtube.com/@ravendb_net">YouTube ▶️</a> 
     <br/><br/>
-    <a href="http://live-test.ravendb.net/">🔌 Try from your browser, now! 🔌</a>
+    <a href="http://live-test.ravendb.net/">🔌 Try from your browser, now! 🔌</a>zd
     <br/><br/>
     <a href="https://ravendb.net/docs">🎒👶 Documentation</a> |
     <a href="https://ravendb.net/articles">📰 Articles</a> | 
@@ -22,7 +22,7 @@ czxczzxzbcxxvc
 ## We're 
 
 - Completely open-source (AGPLv3)
-
+dsdasdfdszdsdv
 - Fully ACID & Secure by default
 
 - Equipped with state-of-art web UI
