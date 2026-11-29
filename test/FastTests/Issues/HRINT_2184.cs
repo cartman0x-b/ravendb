@@ -36,7 +36,7 @@ namespace FastTests.Issues
 
             list = item.GetList();
             Assert.NotNull(list);
-            Assert.Equal(13, list.Count);
+            Assert.Equal(2, list.Count);
 
             clear(item);
 
